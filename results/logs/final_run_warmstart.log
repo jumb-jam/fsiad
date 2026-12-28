@@ -1,0 +1,361 @@
+6.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.3s 3 0.00s - to python to disable frozen modules.
+6.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+6.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.9s 7 0.00s - to python to disable frozen modules.
+6.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.1s 9 Cloning into '/kaggle/working/fsiad'...
+8.6s 10 remote: Enumerating objects: 209, done.[K
+8.6s 11 remote: Counting objects:   0% (1/209)[Kremote: Counting objects:   1% (3/209)[Kremote: Counting objects:   2% (5/209)[Kremote: Counting objects:   3% (7/209)[Kremote: Counting objects:   4% (9/209)[Kremote: Counting objects:   5% (11/209)[Kremote: Counting objects:   6% (13/209)[Kremote: Counting objects:   7% (15/209)[Kremote: Counting objects:   8% (17/209)[Kremote: Counting objects:   9% (19/209)[Kremote: Counting objects:  10% (21/209)[Kremote: Counting objects:  11% (23/209)[Kremote: Counting objects:  12% (26/209)[Kremote: Counting objects:  13% (28/209)[Kremote: Counting objects:  14% (30/209)[Kremote: Counting objects:  15% (32/209)[Kremote: Counting objects:  16% (34/209)[Kremote: Counting objects:  17% (36/209)[Kremote: Counting objects:  18% (38/209)[Kremote: Counting objects:  19% (40/209)[Kremote: Counting objects:  20% (42/209)[Kremote: Counting objects:  21% (44/209)[Kremote: Counting objects:  22% (46/209)[Kremote: Counting objects:  23% (49/209)[Kremote: Counting objects:  24% (51/209)[Kremote: Counting objects:  25% (53/209)[Kremote: Counting objects:  26% (55/209)[Kremote: Counting objects:  27% (57/209)[Kremote: Counting objects:  28% (59/209)[Kremote: Counting objects:  29% (61/209)[Kremote: Counting objects:  30% (63/209)[Kremote: Counting objects:  31% (65/209)[Kremote: Counting objects:  32% (67/209)[Kremote: Counting objects:  33% (69/209)[Kremote: Counting objects:  34% (72/209)[Kremote: Counting objects:  35% (74/209)[Kremote: Counting objects:  36% (76/209)[Kremote: Counting objects:  37% (78/209)[Kremote: Counting objects:  38% (80/209)[Kremote: Counting objects:  39% (82/209)[Kremote: Counting objects:  40% (84/209)[Kremote: Counting objects:  41% (86/209)[Kremote: Counting objects:  42% (88/209)[Kremote: Counting objects:  43% (90/209)[Kremote: Counting objects:  44% (92/209)[Kremote: Counting objects:  45% (95/209)[Kremote: Counting objects:  46% (97/209)[Kremote: Counting objects:  47% (99/209)[Kremote: Counting objects:  48% (101/209)[Kremote: Counting objects:  49% (103/209)[Kremote: Counting objects:  50% (105/209)[Kremote: Counting objects:  51% (107/209)[Kremote: Counting objects:  52% (109/209)[Kremote: Counting objects:  53% (111/209)[Kremote: Counting objects:  54% (113/209)[Kremote: Counting objects:  55% (115/209)[Kremote: Counting objects:  56% (118/209)[Kremote: Counting objects:  57% (120/209)[Kremote: Counting objects:  58% (122/209)[Kremote: Counting objects:  59% (124/209)[Kremote: Counting objects:  60% (126/209)[Kremote: Counting objects:  61% (128/209)[Kremote: Counting objects:  62% (130/209)[Kremote: Counting objects:  63% (132/209)[Kremote: Counting objects:  64% (134/209)[Kremote: Counting objects:  65% (136/209)[Kremote: Counting objects:  66% (138/209)[Kremote: Counting objects:  67% (141/209)[Kremote: Counting objects:  68% (143/209)[Kremote: Counting objects:  69% (145/209)[Kremote: Counting objects:  70% (147/209)[Kremote: Counting objects:  71% (149/209)[Kremote: Counting objects:  72% (151/209)[Kremote: Counting objects:  73% (153/209)[Kremote: Counting objects:  74% (155/209)[Kremote: Counting objects:  75% (157/209)[Kremote: Counting objects:  76% (159/209)[Kremote: Counting objects:  77% (161/209)[Kremote: Counting objects:  78% (164/209)[Kremote: Counting objects:  79% (166/209)[Kremote: Counting objects:  80% (168/209)[Kremote: Counting objects:  81% (170/209)[Kremote: Counting objects:  82% (172/209)[Kremote: Counting objects:  83% (174/209)[Kremote: Counting objects:  84% (176/209)[Kremote: Counting objects:  85% (178/209)[Kremote: Counting objects:  86% (180/209)[Kremote: Counting objects:  87% (182/209)[Kremote: Counting objects:  88% (184/209)[Kremote: Counting objects:  89% (187/209)[Kremote: Counting objects:  90% (189/209)[Kremote: Counting objects:  91% (191/209)[Kremote: Counting objects:  92% (193/209)[Kremote: Counting objects:  93% (195/209)[Kremote: Counting objects:  94% (197/209)[Kremote: Counting objects:  95% (199/209)[Kremote: Counting objects:  96% (201/209)[Kremote: Counting objects:  97% (203/209)[Kremote: Counting objects:  98% (205/209)[Kremote: Counting objects:  99% (207/209)[Kremote: Counting objects: 100% (209/209)[Kremote: Counting objects: 100% (209/209), done.[K
+8.6s 12 remote: Compressing objects:   0% (1/202)[Kremote: Compressing objects:   1% (3/202)[Kremote: Compressing objects:   2% (5/202)[Kremote: Compressing objects:   3% (7/202)[Kremote: Compressing objects:   4% (9/202)[Kremote: Compressing objects:   5% (11/202)[Kremote: Compressing objects:   6% (13/202)[Kremote: Compressing objects:   7% (15/202)[Kremote: Compressing objects:   8% (17/202)[Kremote: Compressing objects:   9% (19/202)[Kremote: Compressing objects:  10% (21/202)[Kremote: Compressing objects:  11% (23/202)[Kremote: Compressing objects:  12% (25/202)[Kremote: Compressing objects:  13% (27/202)[Kremote: Compressing objects:  14% (29/202)[Kremote: Compressing objects:  15% (31/202)[Kremote: Compressing objects:  16% (33/202)[Kremote: Compressing objects:  17% (35/202)[Kremote: Compressing objects:  18% (37/202)[Kremote: Compressing objects:  19% (39/202)[Kremote: Compressing objects:  20% (41/202)[Kremote: Compressing objects:  21% (43/202)[Kremote: Compressing objects:  22% (45/202)[Kremote: Compressing objects:  23% (47/202)[Kremote: Compressing objects:  24% (49/202)[Kremote: Compressing objects:  25% (51/202)[Kremote: Compressing objects:  26% (53/202)[Kremote: Compressing objects:  27% (55/202)[Kremote: Compressing objects:  28% (57/202)[Kremote: Compressing objects:  29% (59/202)[Kremote: Compressing objects:  30% (61/202)[Kremote: Compressing objects:  31% (63/202)[Kremote: Compressing objects:  32% (65/202)[Kremote: Compressing objects:  33% (67/202)[Kremote: Compressing objects:  34% (69/202)[Kremote: Compressing objects:  35% (71/202)[Kremote: Compressing objects:  36% (73/202)[Kremote: Compressing objects:  37% (75/202)[Kremote: Compressing objects:  38% (77/202)[Kremote: Compressing objects:  39% (79/202)[Kremote: Compressing objects:  40% (81/202)[Kremote: Compressing objects:  41% (83/202)[Kremote: Compressing objects:  42% (85/202)[Kremote: Compressing objects:  43% (87/202)[Kremote: Compressing objects:  44% (89/202)[Kremote: Compressing objects:  45% (91/202)[Kremote: Compressing objects:  46% (93/202)[Kremote: Compressing objects:  47% (95/202)[Kremote: Compressing objects:  48% (97/202)[Kremote: Compressing objects:  49% (99/202)[Kremote: Compressing objects:  50% (101/202)[Kremote: Compressing objects:  51% (104/202)[Kremote: Compressing objects:  52% (106/202)[Kremote: Compressing objects:  53% (108/202)[Kremote: Compressing objects:  54% (110/202)[Kremote: Compressing objects:  55% (112/202)[Kremote: Compressing objects:  56% (114/202)[Kremote: Compressing objects:  57% (116/202)[Kremote: Compressing objects:  58% (118/202)[Kremote: Compressing objects:  59% (120/202)[Kremote: Compressing objects:  60% (122/202)[Kremote: Compressing objects:  61% (124/202)[Kremote: Compressing objects:  62% (126/202)[Kremote: Compressing objects:  63% (128/202)[Kremote: Compressing objects:  64% (130/202)[Kremote: Compressing objects:  65% (132/202)[Kremote: Compressing objects:  66% (134/202)[Kremote: Compressing objects:  67% (136/202)[Kremote: Compressing objects:  68% (138/202)[Kremote: Compressing objects:  69% (140/202)[Kremote: Compressing objects:  70% (142/202)[Kremote: Compressing objects:  71% (144/202)[Kremote: Compressing objects:  72% (146/202)[Kremote: Compressing objects:  73% (148/202)[Kremote: Compressing objects:  74% (150/202)[Kremote: Compressing objects:  75% (152/202)[Kremote: Compressing objects:  76% (154/202)[Kremote: Compressing objects:  77% (156/202)[Kremote: Compressing objects:  78% (158/202)[Kremote: Compressing objects:  79% (160/202)[Kremote: Compressing objects:  80% (162/202)[Kremote: Compressing objects:  81% (164/202)[Kremote: Compressing objects:  82% (166/202)[Kremote: Compressing objects:  83% (168/202)[Kremote: Compressing objects:  84% (170/202)[Kremote: Compressing objects:  85% (172/202)[Kremote: Compressing objects:  86% (174/202)[Kremote: Compressing objects:  87% (176/202)[Kremote: Compressing objects:  88% (178/202)[Kremote: Compressing objects:  89% (180/202)[Kremote: Compressing objects:  90% (182/202)[Kremote: Compressing objects:  91% (184/202)[Kremote: Compressing objects:  92% (186/202)[Kremote: Compressing objects:  93% (188/202)[Kremote: Compressing objects:  94% (190/202)[Kremote: Compressing objects:  95% (192/202)[Kremote: Compressing objects:  96% (194/202)[Kremote: Compressing objects:  97% (196/202)[Kremote: Compressing objects:  98% (198/202)[Kremote: Compressing objects:  99% (200/202)[Kremote: Compressing objects: 100% (202/202)[Kremote: Compressing objects: 100% (202/202), done.[K
+8.7s 13 Receiving objects:   0% (1/209)Receiving objects:   1% (3/209)Receiving objects:   2% (5/209)Receiving objects:   3% (7/209)Receiving objects:   4% (9/209)Receiving objects:   5% (11/209)Receiving objects:   6% (13/209)Receiving objects:   7% (15/209)Receiving objects:   8% (17/209)Receiving objects:   9% (19/209)Receiving objects:  10% (21/209)Receiving objects:  11% (23/209)Receiving objects:  12% (26/209)Receiving objects:  13% (28/209)Receiving objects:  14% (30/209)Receiving objects:  15% (32/209)Receiving objects:  16% (34/209)Receiving objects:  17% (36/209)Receiving objects:  18% (38/209)Receiving objects:  19% (40/209)Receiving objects:  20% (42/209)Receiving objects:  21% (44/209)Receiving objects:  22% (46/209)Receiving objects:  23% (49/209)Receiving objects:  24% (51/209)Receiving objects:  25% (53/209)Receiving objects:  26% (55/209)Receiving objects:  27% (57/209)Receiving objects:  28% (59/209)Receiving objects:  29% (61/209)Receiving objects:  30% (63/209)Receiving objects:  31% (65/209)Receiving objects:  32% (67/209)Receiving objects:  33% (69/209)Receiving objects:  34% (72/209)Receiving objects:  35% (74/209)Receiving objects:  36% (76/209)Receiving objects:  37% (78/209)Receiving objects:  38% (80/209)Receiving objects:  39% (82/209)Receiving objects:  40% (84/209)Receiving objects:  41% (86/209)Receiving objects:  42% (88/209)Receiving objects:  43% (90/209)Receiving objects:  44% (92/209)Receiving objects:  45% (95/209)Receiving objects:  46% (97/209)Receiving objects:  47% (99/209)Receiving objects:  48% (101/209)Receiving objects:  49% (103/209)Receiving objects:  50% (105/209)Receiving objects:  51% (107/209)Receiving objects:  52% (109/209)Receiving objects:  53% (111/209)Receiving objects:  54% (113/209)Receiving objects:  55% (115/209)Receiving objects:  56% (118/209)Receiving objects:  57% (120/209)remote: Total 209 (delta 106), reused 0 (delta 0), pack-reused 0 (from 0)[K
+8.7s 14 Receiving objects:  58% (122/209)Receiving objects:  59% (124/209)Receiving objects:  60% (126/209)Receiving objects:  61% (128/209)Receiving objects:  62% (130/209)Receiving objects:  63% (132/209)Receiving objects:  64% (134/209)Receiving objects:  65% (136/209)Receiving objects:  66% (138/209)Receiving objects:  67% (141/209)Receiving objects:  68% (143/209)Receiving objects:  69% (145/209)Receiving objects:  70% (147/209)Receiving objects:  71% (149/209)Receiving objects:  72% (151/209)Receiving objects:  73% (153/209)Receiving objects:  74% (155/209)Receiving objects:  75% (157/209)Receiving objects:  76% (159/209)Receiving objects:  77% (161/209)Receiving objects:  78% (164/209)Receiving objects:  79% (166/209)Receiving objects:  80% (168/209)Receiving objects:  81% (170/209)Receiving objects:  82% (172/209)Receiving objects:  83% (174/209)Receiving objects:  84% (176/209)Receiving objects:  85% (178/209)Receiving objects:  86% (180/209)Receiving objects:  87% (182/209)Receiving objects:  88% (184/209)Receiving objects:  89% (187/209)Receiving objects:  90% (189/209)Receiving objects:  91% (191/209)Receiving objects:  92% (193/209)Receiving objects:  93% (195/209)Receiving objects:  94% (197/209)Receiving objects:  95% (199/209)Receiving objects:  96% (201/209)Receiving objects:  97% (203/209)Receiving objects:  98% (205/209)Receiving objects:  99% (207/209)Receiving objects: 100% (209/209)Receiving objects: 100% (209/209), 100.72 KiB | 2.10 MiB/s, done.
+8.7s 15 Resolving deltas:   0% (0/106)Resolving deltas:   1% (2/106)Resolving deltas:   2% (3/106)Resolving deltas:   3% (4/106)Resolving deltas:   4% (5/106)Resolving deltas:   6% (7/106)Resolving deltas:   7% (8/106)Resolving deltas:   8% (9/106)Resolving deltas:   9% (10/106)Resolving deltas:  11% (12/106)Resolving deltas:  12% (13/106)Resolving deltas:  13% (14/106)Resolving deltas:  14% (15/106)Resolving deltas:  16% (17/106)Resolving deltas:  17% (19/106)Resolving deltas:  18% (20/106)Resolving deltas:  19% (21/106)Resolving deltas:  21% (23/106)Resolving deltas:  22% (24/106)Resolving deltas:  23% (25/106)Resolving deltas:  24% (26/106)Resolving deltas:  26% (28/106)Resolving deltas:  27% (29/106)Resolving deltas:  28% (30/106)Resolving deltas:  29% (31/106)Resolving deltas:  30% (32/106)Resolving deltas:  31% (33/106)Resolving deltas:  32% (34/106)Resolving deltas:  33% (35/106)Resolving deltas:  34% (37/106)Resolving deltas:  35% (38/106)Resolving deltas:  36% (39/106)Resolving deltas:  37% (40/106)Resolving deltas:  38% (41/106)Resolving deltas:  39% (42/106)Resolving deltas:  40% (43/106)Resolving deltas:  41% (44/106)Resolving deltas:  42% (45/106)Resolving deltas:  44% (47/106)Resolving deltas:  45% (48/106)Resolving deltas:  46% (49/106)Resolving deltas:  47% (50/106)Resolving deltas:  48% (51/106)Resolving deltas:  49% (52/106)Resolving deltas:  50% (53/106)Resolving deltas:  51% (55/106)Resolving deltas:  52% (56/106)Resolving deltas:  53% (57/106)Resolving deltas:  54% (58/106)Resolving deltas:  55% (59/106)Resolving deltas:  56% (60/106)Resolving deltas:  57% (61/106)Resolving deltas:  58% (62/106)Resolving deltas:  59% (63/106)Resolving deltas:  60% (64/106)Resolving deltas:  62% (66/106)Resolving deltas:  63% (67/106)Resolving deltas:  65% (69/106)Resolving deltas:  66% (70/106)Resolving deltas:  67% (72/106)Resolving deltas:  68% (73/106)Resolving deltas:  69% (74/106)Resolving deltas:  70% (75/106)Resolving deltas:  71% (76/106)Resolving deltas:  72% (77/106)Resolving deltas:  73% (78/106)Resolving deltas:  74% (79/106)Resolving deltas:  75% (80/106)Resolving deltas:  76% (81/106)Resolving deltas:  78% (83/106)Resolving deltas:  79% (84/106)Resolving deltas:  80% (85/106)Resolving deltas:  81% (86/106)Resolving deltas:  82% (87/106)Resolving deltas:  83% (88/106)Resolving deltas:  84% (90/106)Resolving deltas:  85% (91/106)Resolving deltas:  86% (92/106)Resolving deltas:  87% (93/106)Resolving deltas:  88% (94/106)Resolving deltas:  90% (96/106)Resolving deltas:  91% (97/106)Resolving deltas:  92% (98/106)Resolving deltas:  93% (99/106)Resolving deltas:  94% (100/106)Resolving deltas:  95% (101/106)Resolving deltas:  96% (102/106)Resolving deltas:  97% (103/106)Resolving deltas:  98% (104/106)Resolving deltas: 100% (106/106)Resolving deltas: 100% (106/106), done.
+8.8s 16 /kaggle/working/fsiad
+21.6s 17 --set cache_dir=/kaggle/input/notebooks/jj9705/fsiad/cache data_root=/kaggle/input/datasets/ipythonx/mvtec-ad eval_every=100
+42.8s 18 [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                 [100%][0m
+42.8s 19 [33m=============================== warnings summary ===============================[0m
+42.8s 20 tests/test_training_parts.py::test_overfit_one_episode
+42.8s 21 /kaggle/working/fsiad/tests/test_training_parts.py:130: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+42.8s 22 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+42.8s 23 losses.append(float(loss))
+42.8s 24 
+42.8s 25 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+42.8s 26 [33m[32m40 passed[0m, [33m[1m1 warning[0m[33m in 19.68s[0m[0m
+2193.1s 27 best lambda=0.2, tau_D=0.2: train AU-PRO 0.9073 (lambda=0: 0.8936)
+2193.1s 28 best lambda=0.2, tau_D=0.2: train AU-PRO 0.9196 (lambda=0: 0.9069)
+2193.1s 29 best lambda=0.2, tau_D=0.1: train AU-PRO 0.9270 (lambda=0: 0.9158)
+2193.1s 30 best lambda=0.1, tau_D=0.2: train AU-PRO 0.9490 (lambda=0: 0.9469)
+2193.1s 31 best lambda=0.2, tau_D=0.2: train AU-PRO 0.9419 (lambda=0: 0.9319)
+2193.1s 32 best positional: percentile=90, weight=0.5: train AU-PRO 0.9042 (off: 0.9004)
+2193.1s 33 best positional: percentile=90, weight=0.5: train AU-PRO 0.9180 (off: 0.9129)
+2193.1s 34 best positional: percentile=90, weight=0.5: train AU-PRO 0.9231 (off: 0.9186)
+2193.1s 35 best positional: percentile=None, weight=0.0: train AU-PRO 0.9462 (off: 0.9462)
+2193.1s 36 best positional: percentile=None, weight=0.0: train AU-PRO 0.9309 (off: 0.9309)
+3500.2s 37 === fold 0 done
+3500.2s 38 warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s 39 early stop: no gain above 0.0005 for 750 steps
+3500.2s 40 best val AU-PRO 0.9589 at step 500 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_linear.pt
+3500.2s 41 warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s 42 early stop: no gain above 0.0005 for 750 steps
+3500.2s 43 best val AU-PRO 0.9547 at step 0 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_fusion.pt
+3500.2s 44 warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s 45 early stop: no gain above 0.0005 for 750 steps
+3500.2s 46 best val AU-PRO 0.9641 at step 700 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_mlp.pt
+4651.1s 47 === fold 1 done
+4651.1s 48 warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s 49 early stop: no gain above 0.0005 for 750 steps
+4651.1s 50 best val AU-PRO 0.9190 at step 100 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_linear.pt
+4651.1s 51 warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s 52 early stop: no gain above 0.0005 for 750 steps
+4651.1s 53 best val AU-PRO 0.9172 at step 0 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_fusion.pt
+4651.1s 54 warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s 55 early stop: no gain above 0.0005 for 750 steps
+4651.1s 56 best val AU-PRO 0.9237 at step 800 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_mlp.pt
+6169.9s 57 === fold 2 done
+6169.9s 58 warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s 59 early stop: no gain above 0.0005 for 750 steps
+6169.9s 60 best val AU-PRO 0.9417 at step 400 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_linear.pt
+6169.9s 61 warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s 62 early stop: no gain above 0.0005 for 750 steps
+6169.9s 63 best val AU-PRO 0.9393 at step 0 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_fusion.pt
+6169.9s 64 warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s 65 early stop: no gain above 0.0005 for 750 steps
+6169.9s 66 best val AU-PRO 0.9435 at step 800 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_mlp.pt
+7389.6s 67 === fold 3 done
+7389.6s 68 warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s 69 early stop: no gain above 0.0005 for 750 steps
+7389.6s 70 best val AU-PRO 0.8203 at step 100 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_linear.pt
+7389.6s 71 warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s 72 early stop: no gain above 0.0005 for 750 steps
+7389.6s 73 best val AU-PRO 0.8167 at step 100 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_fusion.pt
+7389.6s 74 warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s 75 early stop: no gain above 0.0005 for 750 steps
+7389.6s 76 best val AU-PRO 0.8214 at step 200 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_mlp.pt
+8944.2s 77 === fold 4 done
+8944.2s 78 warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s 79 early stop: no gain above 0.0005 for 750 steps
+8944.2s 80 best val AU-PRO 0.9805 at step 400 (start 0.9777); saved /kaggle/working/results/checkpoints/fold4_linear.pt
+8944.2s 81 warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s 82 early stop: no gain above 0.0005 for 750 steps
+8944.2s 83 best val AU-PRO 0.9777 at step 0 (start 0.9777); saved /kaggle/working/results/checkpoints/fold4_fusion.pt
+8944.2s 84 warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s 85 early stop: no gain above 0.0005 for 750 steps
+8944.2s 86 best val AU-PRO 0.9833 at step 1400 (start 0.9777); saved /kaggle/working/results/checkpoints/fold4_mlp.pt
+14596.8s 87 ==> eval0.log <==
+14596.8s 88 fusion            72.4
+14596.8s 89 fusion+pos        72.4
+14596.8s 90 linear            72.3
+14596.8s 91 linear+pos        72.3
+14596.8s 92 mlp               70.3
+14596.8s 93 mlp+pos           70.3
+14596.8s 94 random_control    67.6
+14596.8s 95 fold 4 screw           988s  methods=['baseline', 'fixed_bank', 'random_control', 'fusion', 'linear', 'mlp']
+14596.8s 96 k0  kd  method
+14596.8s 97 2   0   baseline          91.6
+14596.8s 98 baseline+pos      91.6
+14596.8s 99 fusion            90.5
+14596.8s 100 fusion+pos        90.5
+14596.8s 101 linear            90.9
+14596.8s 102 linear+pos        90.9
+14596.8s 103 mlp               81.8
+14596.8s 104 mlp+pos           81.8
+14596.8s 105 1   baseline          91.1
+14596.8s 106 baseline+pos      91.1
+14596.8s 107 fixed_bank        92.7
+14596.8s 108 fixed_bank+pos    92.7
+14596.8s 109 fusion            92.3
+14596.8s 110 fusion+pos        92.3
+14596.8s 111 linear            92.7
+14596.8s 112 linear+pos        92.7
+14596.8s 113 mlp               89.1
+14596.8s 114 mlp+pos           89.1
+14596.8s 115 random_control    88.0
+14596.8s 116 
+14596.8s 117 results in /kaggle/working/results/eval_a.csv
+14596.8s 118 
+14596.8s 119 ==> eval1.log <==
+14596.8s 120 fusion            89.4
+14596.8s 121 fusion+pos        89.4
+14596.8s 122 linear            89.6
+14596.8s 123 linear+pos        89.6
+14596.8s 124 mlp               89.5
+14596.8s 125 mlp+pos           89.5
+14596.8s 126 random_control    88.7
+14596.8s 127 fold 3 zipper         1380s  methods=['baseline', 'fixed_bank', 'random_control', 'fusion', 'linear', 'mlp']
+14596.8s 128 k0  kd  method
+14596.8s 129 2   0   baseline          84.9
+14596.8s 130 baseline+pos      84.9
+14596.8s 131 fusion            83.1
+14596.8s 132 fusion+pos        83.1
+14596.8s 133 linear            84.6
+14596.8s 134 linear+pos        84.6
+14596.8s 135 mlp               85.1
+14596.8s 136 mlp+pos           85.1
+14596.8s 137 1   baseline          84.3
+14596.8s 138 baseline+pos      84.3
+14596.8s 139 fixed_bank        90.6
+14596.8s 140 fixed_bank+pos    90.6
+14596.8s 141 fusion            91.1
+14596.8s 142 fusion+pos        91.1
+14596.8s 143 linear            91.3
+14596.8s 144 linear+pos        91.3
+14596.8s 145 mlp               91.6
+14596.8s 146 mlp+pos           91.6
+14596.8s 147 random_control    84.6
+14596.8s 148 
+14596.8s 149 results in /kaggle/working/results/eval_b.csv
+14600.1s 150 Primary comparison:
+14600.1s 151 primary   metric  k0  kd subset method        ref  n_categories  mean_delta  median_delta    ci_low  ci_high  wins  losses  p_value   p_holm
+14600.1s 152 True px_aupro   2   1    all linear fixed_bank            15    0.001811      0.001157 -0.001319 0.004886     9       6 0.187622 0.187622
+14600.1s 153 
+14600.1s 154 All comparisons on the full test set (deltas x100):
+14600.1s 155 primary    metric  k0  kd subset         method        ref  n_categories  mean_delta  median_delta  ci_low  ci_high  wins  losses  p_value   p_holm
+14600.1s 156 True  px_aupro   2   1    all         linear fixed_bank            15        0.18          0.12   -0.13     0.49     9       6 0.187622 0.187622
+14600.1s 157 False    img_ap   2   0    all         fusion   baseline            15       -0.07          0.00   -0.20     0.03     5       7 0.432768 1.000000
+14600.1s 158 False    img_ap   2   0    all         linear     fusion            15       -0.00          0.02   -0.29     0.19    10       3 0.151956 1.000000
+14600.1s 159 False    img_ap   2   0    all         linear   baseline            15       -0.07          0.00   -0.48     0.21     7       6 0.700703 1.000000
+14600.1s 160 False    img_ap   2   0    all            mlp   baseline            15       -1.36          0.00   -4.41     0.25     6       4 0.798859 1.000000
+14600.1s 161 False    img_ap   2   0    all            mlp     linear            15       -1.29          0.00   -3.93     0.06     7       6 0.972125 1.000000
+14600.1s 162 False    img_ap   2   0    all   baseline+pos   baseline            15       -0.13          0.00   -0.36    -0.01     2       6 0.068704 1.000000
+14600.1s 163 False    img_ap   2   0    all     fusion+pos     fusion            15       -0.15          0.00   -0.38    -0.01     2       6 0.123485 1.000000
+14600.1s 164 False    img_ap   2   0    all     linear+pos     linear            15       -0.12          0.00   -0.30    -0.01     2       6 0.068704 1.000000
+14600.1s 165 False    img_ap   2   0    all        mlp+pos        mlp            15       -0.11          0.00   -0.26    -0.01     2       6 0.068704 1.000000
+14600.1s 166 False    img_ap   2   0    all        mlp+pos   baseline            15       -1.47         -0.00   -4.51     0.13     5       8 0.463071 1.000000
+14600.1s 167 False    img_ap   2   1    all         linear fixed_bank            15       -0.05          0.00   -0.36     0.15     7       5 0.432768 1.000000
+14600.1s 168 False    img_ap   2   1    all         fusion fixed_bank            15       -0.02          0.00   -0.08     0.04     6       6 0.694887 1.000000
+14600.1s 169 False    img_ap   2   1    all         fusion   baseline            15        0.17          0.02    0.02     0.38     9       4 0.054624 1.000000
+14600.1s 170 False    img_ap   2   1    all         linear     fusion            15       -0.03          0.01   -0.28     0.12    10       3 0.100525 1.000000
+14600.1s 171 False    img_ap   2   1    all            mlp fixed_bank            15       -0.91          0.00   -2.97     0.17     7       6 0.463071 1.000000
+14600.1s 172 False    img_ap   2   1    all         linear   baseline            15        0.14          0.01   -0.00     0.33     9       3 0.059739 1.000000
+14600.1s 173 False    img_ap   2   1    all            mlp   baseline            15       -0.72          0.01   -2.61     0.31     8       5 0.172955 1.000000
+14600.1s 174 False    img_ap   2   1    all     fixed_bank   baseline            15        0.19          0.03    0.04     0.43    10       3 0.010747 1.000000
+14600.1s 175 False    img_ap   2   1    all random_control   baseline            15       -0.05          0.00   -0.20     0.04     6       6 0.813945 1.000000
+14600.1s 176 False    img_ap   2   1    all            mlp     linear            15       -0.86          0.00   -2.62     0.04     6       7 0.916512 1.000000
+14600.1s 177 False    img_ap   2   1    all   baseline+pos   baseline            15       -0.16          0.00   -0.38    -0.02     0       7 0.017960 1.000000
+14600.1s 178 False    img_ap   2   1    all fixed_bank+pos fixed_bank            15       -0.15         -0.02   -0.38    -0.02     0       8 0.011719 1.000000
+14600.1s 179 False    img_ap   2   1    all     fusion+pos     fusion            15       -0.16         -0.02   -0.38    -0.02     0       8 0.011719 1.000000
+14600.1s 180 False    img_ap   2   1    all     linear+pos     linear            15       -0.11         -0.01   -0.27    -0.01     0       8 0.011719 1.000000
+14600.1s 181 False    img_ap   2   1    all        mlp+pos        mlp            15       -0.09         -0.00   -0.23    -0.01     0       8 0.011719 1.000000
+14600.1s 182 False    img_ap   2   1    all        mlp+pos fixed_bank            15       -1.00          0.00   -3.05     0.08     6       7 0.600179 1.000000
+14600.1s 183 False    img_ap   2   1    all        mlp+pos   baseline            15       -0.81          0.00   -2.68     0.22     7       6 0.972125 1.000000
+14600.1s 184 False    img_ap   2   1    all fixed_bank+pos   baseline            15        0.04          0.00   -0.24     0.34     6       6 0.813945 1.000000
+14600.1s 185 False img_auroc   2   0    all         fusion   baseline            15       -0.09          0.00   -0.26     0.06     5       7 0.388186 1.000000
+14600.1s 186 False img_auroc   2   0    all         linear     fusion            15        0.20          0.07   -0.12     0.50    10       3 0.100525 1.000000
+14600.1s 187 False img_auroc   2   0    all         linear   baseline            15        0.10          0.00   -0.31     0.48     7       5 0.694887 1.000000
+14600.1s 188 False img_auroc   2   0    all            mlp   baseline            15       -0.63          0.00   -2.75     0.64     6       4 0.646462 1.000000
+14600.1s 189 False img_auroc   2   0    all            mlp     linear            15       -0.73          0.00   -2.44     0.20     7       5 0.753684 1.000000
+14600.1s 190 False img_auroc   2   0    all   baseline+pos   baseline            15       -0.38          0.00   -1.02    -0.01     2       6 0.092892 1.000000
+14600.1s 191 False img_auroc   2   0    all     fusion+pos     fusion            15       -0.41          0.00   -1.09    -0.02     2       6 0.123485 1.000000
+14600.1s 192 False img_auroc   2   0    all     linear+pos     linear            15       -0.36          0.00   -0.94    -0.01     2       6 0.092892 1.000000
+14600.1s 193 False img_auroc   2   0    all        mlp+pos        mlp            15       -0.33          0.00   -0.82    -0.02     2       6 0.123485 1.000000
+14600.1s 194 False img_auroc   2   0    all        mlp+pos   baseline            15       -0.96         -0.01   -3.05     0.30     5       8 0.649644 1.000000
+14600.1s 195 False img_auroc   2   1    all         linear fixed_bank            15        0.07          0.00   -0.27     0.36     7       5 0.432768 1.000000
+14600.1s 196 False img_auroc   2   1    all         fusion fixed_bank            15       -0.02          0.00   -0.14     0.09     6       6 0.813945 1.000000
+14600.1s 197 False img_auroc   2   1    all         fusion   baseline            15        0.27          0.04    0.06     0.53     9       4 0.054624 1.000000
+14600.1s 198 False img_auroc   2   1    all         linear     fusion            15        0.09          0.04   -0.17     0.29    10       3 0.100525 1.000000
+14600.1s 199 False img_auroc   2   1    all            mlp fixed_bank            15       -0.42          0.00   -1.83     0.41     8       5 0.310897 1.000000
+14600.1s 200 False img_auroc   2   1    all         linear   baseline            15        0.35          0.04    0.01     0.74     9       4 0.054624 1.000000
+14600.1s 201 False img_auroc   2   1    all            mlp   baseline            15       -0.14          0.08   -1.52     0.75     9       4 0.100525 1.000000
+14600.1s 202 False img_auroc   2   1    all     fixed_bank   baseline            15        0.28          0.10    0.12     0.48    10       2 0.004742 1.000000
+14600.1s 203 False img_auroc   2   1    all random_control   baseline            15       -0.17          0.00   -0.55     0.04     5       6 0.593712 1.000000
+14600.1s 204 False img_auroc   2   1    all            mlp     linear            15       -0.49          0.00   -1.58     0.10     7       6 0.649644 1.000000
+14600.1s 205 False img_auroc   2   1    all   baseline+pos   baseline            15       -0.43         -0.00   -1.06    -0.06     0       8 0.011719 1.000000
+14600.1s 206 False img_auroc   2   1    all fixed_bank+pos fixed_bank            15       -0.45         -0.05   -1.10    -0.07     0       8 0.011719 1.000000
+14600.1s 207 False img_auroc   2   1    all     fusion+pos     fusion            15       -0.47         -0.06   -1.14    -0.08     0       8 0.011719 1.000000
+14600.1s 208 False img_auroc   2   1    all     linear+pos     linear            15       -0.34         -0.03   -0.86    -0.04     0       8 0.011719 1.000000
+14600.1s 209 False img_auroc   2   1    all        mlp+pos        mlp            15       -0.29         -0.01   -0.75    -0.02     0       8 0.011719 1.000000
+14600.1s 210 False img_auroc   2   1    all        mlp+pos fixed_bank            15       -0.71          0.00   -2.13     0.15     7       6 0.700703 1.000000
+14600.1s 211 False img_auroc   2   1    all        mlp+pos   baseline            15       -0.43          0.00   -1.78     0.43     7       6 0.972125 1.000000
+14600.1s 212 False img_auroc   2   1    all fixed_bank+pos   baseline            15       -0.16          0.00   -0.81     0.29     6       7 0.916512 1.000000
+14600.1s 213 False img_f1max   2   0    all         fusion   baseline            15       -0.12         -0.01   -0.22    -0.03     2       8 0.046853 1.000000
+14600.1s 214 False img_f1max   2   0    all         linear     fusion            15        0.06          0.00   -0.30     0.42     7       4 0.476907 1.000000
+14600.1s 215 False img_f1max   2   0    all         linear   baseline            15       -0.06          0.00   -0.44     0.27     5       6 0.722108 1.000000
+14600.1s 216 False img_f1max   2   0    all            mlp   baseline            15       -0.58          0.00   -2.30     0.50     4       5 0.767097 1.000000
+14600.1s 217 False img_f1max   2   0    all            mlp     linear            15       -0.52          0.00   -1.88     0.30     6       5 0.789675 1.000000
+14600.1s 218 False img_f1max   2   0    all   baseline+pos   baseline            15       -0.13          0.00   -0.24    -0.03     2       6 0.049950 1.000000
+14600.1s 219 False img_f1max   2   0    all     fusion+pos     fusion            15       -0.14          0.00   -0.27    -0.04     2       6 0.035692 1.000000
+14600.1s 220 False img_f1max   2   0    all     linear+pos     linear            15       -0.10         -0.01   -0.16    -0.04     0       8 0.011719 1.000000
+14600.1s 221 False img_f1max   2   0    all        mlp+pos        mlp            15       -0.07          0.00   -0.15    -0.00     1       6 0.090969 1.000000
+14600.1s 222 False img_f1max   2   0    all        mlp+pos   baseline            15       -0.65         -0.01   -2.37     0.47     3       8 0.247746 1.000000
+14600.1s 223 False img_f1max   2   1    all         linear fixed_bank            15       -0.10          0.00   -0.49     0.17     6       6 0.875329 1.000000
+14600.1s 224 False img_f1max   2   1    all         fusion fixed_bank            15       -0.07          0.00   -0.15     0.01     3       7 0.092601 1.000000
+14600.1s 225 False img_f1max   2   1    all         fusion   baseline            15        0.21          0.07    0.07     0.38     8       4 0.034170 1.000000
+14600.1s 226 False img_f1max   2   1    all         linear     fusion            15       -0.03          0.05   -0.38     0.22     9       4 0.196051 1.000000
+14600.1s 227 False img_f1max   2   1    all            mlp fixed_bank            15       -0.49          0.00   -1.76     0.28     7       5 0.937473 1.000000
+14600.1s 228 False img_f1max   2   1    all         linear   baseline            15        0.18          0.03   -0.09     0.45     9       3 0.099481 1.000000
+14600.1s 229 False img_f1max   2   1    all            mlp   baseline            15       -0.20          0.07   -1.37     0.54     8       4 0.209427 1.000000
+14600.1s 230 False img_f1max   2   1    all     fixed_bank   baseline            15        0.28          0.26    0.14     0.47    11       1 0.002873 1.000000
+14600.1s 231 False img_f1max   2   1    all random_control   baseline            15       -0.06          0.00   -0.27     0.10     7       5 0.637870 1.000000
+14600.1s 232 False img_f1max   2   1    all            mlp     linear            15       -0.38          0.00   -1.29     0.14     7       4 1.000000 1.000000
+14600.1s 233 False img_f1max   2   1    all   baseline+pos   baseline            15       -0.23          0.00   -0.43    -0.07     0       7 0.017960 1.000000
+14600.1s 234 False img_f1max   2   1    all fixed_bank+pos fixed_bank            15       -0.27         -0.19   -0.45    -0.12     0       8 0.011719 1.000000
+14600.1s 235 False img_f1max   2   1    all     fusion+pos     fusion            15       -0.29         -0.26   -0.48    -0.13     0       8 0.011719 1.000000
+14600.1s 236 False img_f1max   2   1    all     linear+pos     linear            15       -0.20          0.00   -0.32    -0.08     0       7 0.017960 1.000000
+14600.1s 237 False img_f1max   2   1    all        mlp+pos        mlp            15       -0.15         -0.13   -0.24    -0.07     0       8 0.011719 1.000000
+14600.1s 238 False img_f1max   2   1    all        mlp+pos fixed_bank            15       -0.64         -0.08   -1.90     0.12     5       8 0.172955 1.000000
+14600.1s 239 False img_f1max   2   1    all        mlp+pos   baseline            15       -0.36          0.00   -1.50     0.38     7       6 0.972125 1.000000
+14600.1s 240 False img_f1max   2   1    all fixed_bank+pos   baseline            15        0.01          0.00   -0.24     0.28     6       6 0.694887 1.000000
+14600.1s 241 False     px_ap   2   0    all         fusion   baseline            15       -0.24         -0.02   -0.68     0.18     6       9 0.421204 1.000000
+14600.1s 242 False     px_ap   2   0    all         linear     fusion            15        0.13          0.11   -0.74     1.04     8       7 0.803955 1.000000
+14600.1s 243 False     px_ap   2   0    all         linear   baseline            15       -0.10         -0.09   -1.25     1.08     7       8 1.000000 1.000000
+14600.1s 244 False     px_ap   2   0    all            mlp   baseline            15       -1.24         -0.79   -3.60     1.07     5      10 0.302795 1.000000
+14600.1s 245 False     px_ap   2   0    all            mlp     linear            15       -1.13         -0.92   -2.53     0.22     5      10 0.151428 1.000000
+14600.1s 246 False     px_ap   2   0    all   baseline+pos   baseline            15       -0.68          0.00   -1.99     0.64     2       7 0.213524 1.000000
+14600.1s 247 False     px_ap   2   0    all     fusion+pos     fusion            15       -0.73          0.00   -2.03     0.57     2       7 0.138641 1.000000
+14600.1s 248 False     px_ap   2   0    all     linear+pos     linear            15       -0.63          0.00   -1.68     0.39     2       7 0.138641 1.000000
+14600.1s 249 False     px_ap   2   0    all        mlp+pos        mlp            15       -0.57          0.00   -1.45     0.22     2       7 0.138641 1.000000
+14600.1s 250 False     px_ap   2   0    all        mlp+pos   baseline            15       -1.81         -0.82   -4.58     1.07     5      10 0.207764 1.000000
+14600.1s 251 False     px_ap   2   1    all         linear fixed_bank            15        0.01         -0.29   -1.13     1.19     5      10 0.719727 1.000000
+14600.1s 252 False     px_ap   2   1    all         fusion fixed_bank            15        0.23         -0.09   -0.29     0.83     7       8 0.678772 1.000000
+14600.1s 253 False     px_ap   2   1    all         fusion   baseline            15        1.34          0.78    0.14     2.81    10       5 0.072998 1.000000
+14600.1s 254 False     px_ap   2   1    all         linear     fusion            15       -0.22         -0.23   -0.90     0.50     6       9 0.524475 1.000000
+14600.1s 255 False     px_ap   2   1    all            mlp fixed_bank            15       -0.94         -0.88   -3.47     1.43     6       9 0.561401 1.000000
+14600.1s 256 False     px_ap   2   1    all         linear   baseline            15        1.12          0.29   -0.54     3.02     9       6 0.359131 1.000000
+14600.1s 257 False     px_ap   2   1    all            mlp   baseline            15        0.17         -0.34   -2.70     3.09     6       9 0.890381 1.000000
+14600.1s 258 False     px_ap   2   1    all     fixed_bank   baseline            15        1.11          0.53    0.29     2.11    13       2 0.010254 1.000000
+14600.1s 259 False     px_ap   2   1    all random_control   baseline            15       -0.66         -0.46   -1.07    -0.33     2      13 0.001526 0.642395
+14600.1s 260 False     px_ap   2   1    all            mlp     linear            15       -0.95         -0.63   -2.46     0.39     6       9 0.359131 1.000000
+14600.1s 261 False     px_ap   2   1    all   baseline+pos   baseline            15       -0.87          0.00   -2.28     0.55     2       7 0.138641 1.000000
+14600.1s 262 False     px_ap   2   1    all fixed_bank+pos fixed_bank            15       -0.80          0.00   -2.14     0.52     2       7 0.173071 1.000000
+14600.1s 263 False     px_ap   2   1    all     fusion+pos     fusion            15       -0.82          0.00   -2.12     0.46     2       7 0.173071 1.000000
+14600.1s 264 False     px_ap   2   1    all     linear+pos     linear            15       -0.71          0.00   -1.79     0.29     2       7 0.109745 1.000000
+14600.1s 265 False     px_ap   2   1    all        mlp+pos        mlp            15       -0.68          0.00   -1.60     0.12     3       6 0.109745 1.000000
+14600.1s 266 False     px_ap   2   1    all        mlp+pos fixed_bank            15       -1.62         -1.47   -4.55     1.26     6       9 0.330261 1.000000
+14600.1s 267 False     px_ap   2   1    all        mlp+pos   baseline            15       -0.51         -1.19   -3.76     2.80     6       9 0.719727 1.000000
+14600.1s 268 False     px_ap   2   1    all fixed_bank+pos   baseline            15        0.31          0.28   -1.26     1.91     9       6 0.719727 1.000000
+14600.1s 269 False  px_aupro   2   0    all         fusion   baseline            15       -0.27          0.02   -0.61     0.01     8       7 0.421204 1.000000
+14600.1s 270 False  px_aupro   2   0    all         linear     fusion            15        0.44          0.22    0.23     0.70    15       0 0.000061 0.027283
+14600.1s 271 False  px_aupro   2   0    all         linear   baseline            15        0.17          0.13   -0.11     0.48     8       7 0.454285 1.000000
+14600.1s 272 False  px_aupro   2   0    all            mlp   baseline            15       -0.35          0.13   -1.90     0.67     8       7 0.638672 1.000000
+14600.1s 273 False  px_aupro   2   0    all            mlp     linear            15       -0.52          0.00   -1.84     0.26     8       7 0.977966 1.000000
+14600.1s 274 False  px_aupro   2   0    all   baseline+pos   baseline            15       -0.01          0.00   -0.18     0.15     4       5 0.858955 1.000000
+14600.1s 275 False  px_aupro   2   0    all     fusion+pos     fusion            15       -0.04          0.00   -0.20     0.10     3       6 0.514670 1.000000
+14600.1s 276 False  px_aupro   2   0    all     linear+pos     linear            15       -0.05          0.00   -0.16     0.05     3       6 0.260393 1.000000
+14600.1s 277 False  px_aupro   2   0    all        mlp+pos        mlp            15       -0.05          0.00   -0.13     0.02     3       6 0.260393 1.000000
+14600.1s 278 False  px_aupro   2   0    all        mlp+pos   baseline            15       -0.40          0.08   -1.96     0.65     8       7 0.977966 1.000000
+14600.1s 279 False  px_aupro   2   1    all         fusion fixed_bank            15       -0.06          0.05   -0.29     0.13     8       7 0.977966 1.000000
+14600.1s 280 False  px_aupro   2   1    all         fusion   baseline            15        1.04          0.27    0.15     2.24    12       3 0.030151 1.000000
+14600.1s 281 False  px_aupro   2   1    all         linear     fusion            15        0.24          0.21    0.11     0.40    11       4 0.002625 1.000000
+14600.1s 282 False  px_aupro   2   1    all            mlp fixed_bank            15       -0.04          0.13   -0.88     0.67    11       4 0.359131 1.000000
+14600.1s 283 False  px_aupro   2   1    all         linear   baseline            15        1.28          0.47    0.37     2.46    12       3 0.008362 1.000000
+14600.1s 284 False  px_aupro   2   1    all            mlp   baseline            15        1.07          0.40    0.12     2.22    11       4 0.047913 1.000000
+14600.1s 285 False  px_aupro   2   1    all     fixed_bank   baseline            15        1.10          0.23    0.16     2.37    12       3 0.005371 1.000000
+14600.1s 286 False  px_aupro   2   1    all random_control   baseline            15       -0.41         -0.25   -0.88    -0.04     3      12 0.035339 1.000000
+14600.1s 287 False  px_aupro   2   1    all            mlp     linear            15       -0.22          0.12   -0.86     0.26    10       5 0.638672 1.000000
+14600.1s 288 False  px_aupro   2   1    all   baseline+pos   baseline            15       -0.09          0.00   -0.36     0.13     4       5 0.593955 1.000000
+14600.1s 289 False  px_aupro   2   1    all fixed_bank+pos fixed_bank            15       -0.07          0.00   -0.31     0.12     4       5 0.767097 1.000000
+14600.1s 290 False  px_aupro   2   1    all     fusion+pos     fusion            15       -0.09          0.00   -0.32     0.08     4       5 0.678402 1.000000
+14600.1s 291 False  px_aupro   2   1    all     linear+pos     linear            15       -0.08          0.00   -0.26     0.05     4       5 0.441268 1.000000
+14600.1s 292 False  px_aupro   2   1    all        mlp+pos        mlp            15       -0.08          0.00   -0.22     0.02     4       5 0.260393 1.000000
+14600.1s 293 False  px_aupro   2   1    all        mlp+pos fixed_bank            15       -0.12          0.06   -0.96     0.62    10       5 0.678772 1.000000
+14600.1s 294 False  px_aupro   2   1    all        mlp+pos   baseline            15        0.99          0.37   -0.00     2.18     9       6 0.168823 1.000000
+14600.1s 295 False  px_aupro   2   1    all fixed_bank+pos   baseline            15        1.03          0.22    0.03     2.32     9       6 0.151428 1.000000
+14600.1s 296 False  px_auroc   2   0    all         fusion   baseline            15       -0.45         -0.04   -0.90    -0.10     6       9 0.072998 1.000000
+14600.1s 297 False  px_auroc   2   0    all         linear     fusion            15        0.10          0.04   -0.03     0.26     9       6 0.229309 1.000000
+14600.1s 298 False  px_auroc   2   0    all         linear   baseline            15       -0.35         -0.01   -0.79    -0.00     6       9 0.302795 1.000000
+14600.1s 299 False  px_auroc   2   0    all            mlp   baseline            15       -1.11         -0.07   -2.48    -0.06     6       9 0.187622 1.000000
+14600.1s 300 False  px_auroc   2   0    all            mlp     linear            15       -0.76         -0.02   -1.90     0.01     6       9 0.252380 1.000000
+14600.1s 301 False  px_auroc   2   0    all   baseline+pos   baseline            15       -0.04          0.00   -0.13     0.03     3       6 0.260393 1.000000
+14600.1s 302 False  px_auroc   2   0    all     fusion+pos     fusion            15       -0.05          0.00   -0.14     0.02     3       6 0.173071 1.000000
+14600.1s 303 False  px_auroc   2   0    all     linear+pos     linear            15       -0.04          0.00   -0.12     0.01     2       7 0.138641 1.000000
+14600.1s 304 False  px_auroc   2   0    all        mlp+pos        mlp            15       -0.03          0.00   -0.10     0.02     2       7 0.374259 1.000000
+14600.1s 305 False  px_auroc   2   0    all        mlp+pos   baseline            15       -1.14         -0.09   -2.50    -0.09     5      10 0.151428 1.000000
+14600.1s 306 False  px_auroc   2   1    all         linear fixed_bank            15       -0.23          0.00   -0.66     0.06     8       7 0.638672 1.000000
+14600.1s 307 False  px_auroc   2   1    all         fusion fixed_bank            15       -0.19         -0.00   -0.47    -0.01     7       8 0.252380 1.000000
+14600.1s 308 False  px_auroc   2   1    all         fusion   baseline            15       -0.00          0.08   -0.67     0.64    11       4 0.454285 1.000000
+14600.1s 309 False  px_auroc   2   1    all         linear     fusion            15       -0.03          0.01   -0.20     0.08     8       7 0.890381 1.000000
+14600.1s 310 False  px_auroc   2   1    all            mlp fixed_bank            15       -0.76         -0.02   -1.85     0.04     5      10 0.252380 1.000000
+14600.1s 311 False  px_auroc   2   1    all         linear   baseline            15       -0.03          0.06   -0.87     0.68    11       4 0.389404 1.000000
+14600.1s 312 False  px_auroc   2   1    all            mlp   baseline            15       -0.57         -0.01   -2.00     0.54     6       9 0.599487 1.000000
+14600.1s 313 False  px_auroc   2   1    all     fixed_bank   baseline            15        0.19          0.05   -0.24     0.71    11       4 0.187622 1.000000
+14600.1s 314 False  px_auroc   2   1    all random_control   baseline            15       -0.34         -0.19   -0.58    -0.16     2      13 0.000610 0.261230
+14600.1s 315 False  px_auroc   2   1    all            mlp     linear            15       -0.53         -0.01   -1.26     0.02     6       9 0.276855 1.000000
+14600.1s 316 False  px_auroc   2   1    all   baseline+pos   baseline            15       -0.09          0.00   -0.28     0.03     3       6 0.173071 1.000000
+14600.1s 317 False  px_auroc   2   1    all fixed_bank+pos fixed_bank            15       -0.07          0.00   -0.21     0.02     3       6 0.173071 1.000000
+14600.1s 318 False  px_auroc   2   1    all     fusion+pos     fusion            15       -0.08          0.00   -0.22     0.02     2       7 0.109745 1.000000
+14600.1s 319 False  px_auroc   2   1    all     linear+pos     linear            15       -0.06         -0.00   -0.18     0.01     1       8 0.085831 1.000000
+14600.1s 320 False  px_auroc   2   1    all        mlp+pos        mlp            15       -0.06         -0.02   -0.17     0.01     1       8 0.085831 1.000000
+14600.1s 321 False  px_auroc   2   1    all        mlp+pos fixed_bank            15       -0.82         -0.08   -1.93     0.00     5      10 0.276855 1.000000
+14600.1s 322 False  px_auroc   2   1    all        mlp+pos   baseline            15       -0.63         -0.06   -2.06     0.48     6       9 0.599487 1.000000
+14600.1s 323 False  px_auroc   2   1    all fixed_bank+pos   baseline            15        0.12          0.05   -0.31     0.65     8       7 0.678772 1.000000
+14600.1s 324 False  px_f1max   2   0    all         fusion   baseline            15       -0.08          0.03   -0.40     0.21     8       7 1.000000 1.000000
+14600.1s 325 False  px_f1max   2   0    all         linear     fusion            15       -0.04         -0.33   -0.57     0.49     6       9 0.803955 1.000000
+14600.1s 326 False  px_f1max   2   0    all         linear   baseline            15       -0.12         -0.47   -0.79     0.53     7       8 0.803955 1.000000
+14600.1s 327 False  px_f1max   2   0    all            mlp   baseline            15       -0.67         -0.94   -2.32     0.95     6       9 0.638672 1.000000
+14600.1s 328 False  px_f1max   2   0    all            mlp     linear            15       -0.55         -0.46   -1.60     0.60     5      10 0.187622 1.000000
+14600.1s 329 False  px_f1max   2   0    all   baseline+pos   baseline            15       -0.25          0.00   -1.27     0.98     3       6 0.260393 1.000000
+14600.1s 330 False  px_f1max   2   0    all     fusion+pos     fusion            15       -0.33          0.00   -1.33     0.88     3       6 0.213524 1.000000
+14600.1s 331 False  px_f1max   2   0    all     linear+pos     linear            15       -0.38          0.00   -1.19     0.50     2       7 0.109745 1.000000
+14600.1s 332 False  px_f1max   2   0    all        mlp+pos        mlp            15       -0.47          0.00   -1.06     0.02     3       6 0.138641 1.000000
+14600.1s 333 False  px_f1max   2   0    all        mlp+pos   baseline            15       -1.14         -1.31   -3.05     0.82     6       9 0.302795 1.000000
+14600.1s 334 False  px_f1max   2   1    all         linear fixed_bank            15        0.10         -0.36   -0.65     0.85     7       8 0.977966 1.000000
+14600.1s 335 False  px_f1max   2   1    all         fusion fixed_bank            15        0.26          0.12   -0.22     0.86    10       5 0.421204 1.000000
+14600.1s 336 False  px_f1max   2   1    all         fusion   baseline            15        1.19          0.53    0.34     2.39    12       3 0.015076 1.000000
+14600.1s 337 False  px_f1max   2   1    all         linear     fusion            15       -0.17         -0.41   -0.60     0.30     6       9 0.389404 1.000000
+14600.1s 338 False  px_f1max   2   1    all            mlp fixed_bank            15       -0.51         -0.75   -2.47     1.33     5      10 0.599487 1.000000
+14600.1s 339 False  px_f1max   2   1    all         linear   baseline            15        1.02          0.21   -0.03     2.28    10       5 0.151428 1.000000
+14600.1s 340 False  px_f1max   2   1    all            mlp   baseline            15        0.41         -0.40   -1.72     2.56     6       9 0.977966 1.000000
+14600.1s 341 False  px_f1max   2   1    all     fixed_bank   baseline            15        0.93          0.44    0.36     1.63    14       1 0.000427 0.183289
+14600.1s 342 False  px_f1max   2   1    all random_control   baseline            15       -0.44         -0.41   -0.66    -0.22     1      14 0.001160 0.491699
+14600.1s 343 False  px_f1max   2   1    all            mlp     linear            15       -0.61         -0.43   -1.89     0.57     5      10 0.330261 1.000000
+14600.1s 344 False  px_f1max   2   1    all   baseline+pos   baseline            15       -0.43          0.00   -1.62     0.86     3       6 0.213524 1.000000
+14600.1s 345 False  px_f1max   2   1    all fixed_bank+pos fixed_bank            15       -0.41          0.00   -1.48     0.77     3       6 0.213524 1.000000
+14600.1s 346 False  px_f1max   2   1    all     fusion+pos     fusion            15       -0.45          0.00   -1.48     0.69     3       6 0.213524 1.000000
+14600.1s 347 False  px_f1max   2   1    all     linear+pos     linear            15       -0.49          0.00   -1.30     0.30     2       7 0.109745 1.000000
+14600.1s 348 False  px_f1max   2   1    all        mlp+pos        mlp            15       -0.56          0.00   -1.20    -0.04     3       6 0.085831 1.000000
+14600.1s 349 False  px_f1max   2   1    all        mlp+pos fixed_bank            15       -1.07         -0.87   -3.31     1.07     6       9 0.359131 1.000000
+14600.1s 350 False  px_f1max   2   1    all        mlp+pos   baseline            15       -0.14         -0.57   -2.49     2.30     6       9 0.761536 1.000000
+14600.1s 351 False  px_f1max   2   1    all fixed_bank+pos   baseline            15        0.52          0.30   -0.64     1.83     9       6 0.719727 1.000000
+14600.1s 352 
+14600.1s 353 wrote stats.csv and tables.md to /kaggle/working/results
+14603.2s 354 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+14603.2s 355 cells[i][c] = re.sub('\\\\\|', '|', cell)
+14603.4s 356 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+14603.4s 357 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+14604.2s 358 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+14604.3s 359 [NbConvertApp] Writing 50372 bytes to __notebook__.ipynb
+14606.9s 360 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+14607.4s 361 [NbConvertApp] Writing 325645 bytes to __results__.html

@@ -1,0 +1,59 @@
+best lambda=0.2, tau_D=0.2: train AU-PRO 0.9073 (lambda=0: 0.8936)
+2193.1s	27	best lambda=0.2, tau_D=0.2: train AU-PRO 0.9196 (lambda=0: 0.9069)
+2193.1s	28	best lambda=0.2, tau_D=0.1: train AU-PRO 0.9270 (lambda=0: 0.9158)
+2193.1s	29	best lambda=0.1, tau_D=0.2: train AU-PRO 0.9490 (lambda=0: 0.9469)
+2193.1s	30	best lambda=0.2, tau_D=0.2: train AU-PRO 0.9419 (lambda=0: 0.9319)
+2193.1s	31	best positional: percentile=90, weight=0.5: train AU-PRO 0.9042 (off: 0.9004)
+2193.1s	32	best positional: percentile=90, weight=0.5: train AU-PRO 0.9180 (off: 0.9129)
+2193.1s	33	best positional: percentile=90, weight=0.5: train AU-PRO 0.9231 (off: 0.9186)
+2193.1s	34	best positional: percentile=None, weight=0.0: train AU-PRO 0.9462 (off: 0.9462)
+2193.1s	35	best positional: percentile=None, weight=0.0: train AU-PRO 0.9309 (off: 0.9309)
+3500.2s	36	=== fold 0 done
+3500.2s	37	warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s	38	early stop: no gain above 0.0005 for 750 steps
+3500.2s	39	best val AU-PRO 0.9589 at step 500 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_linear.pt
+3500.2s	40	warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s	41	early stop: no gain above 0.0005 for 750 steps
+3500.2s	42	best val AU-PRO 0.9547 at step 0 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_fusion.pt
+3500.2s	43	warm start: lambda=0.2  tau_D=0.2  (fold 0 fixed bank)
+3500.2s	44	early stop: no gain above 0.0005 for 750 steps
+3500.2s	45	best val AU-PRO 0.9641 at step 700 (start 0.9547); saved /kaggle/working/results/checkpoints/fold0_mlp.pt
+4651.1s	46	=== fold 1 done
+4651.1s	47	warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s	48	early stop: no gain above 0.0005 for 750 steps
+4651.1s	49	best val AU-PRO 0.9190 at step 100 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_linear.pt
+4651.1s	50	warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s	51	early stop: no gain above 0.0005 for 750 steps
+4651.1s	52	best val AU-PRO 0.9172 at step 0 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_fusion.pt
+4651.1s	53	warm start: lambda=0.2  tau_D=0.2  (fold 1 fixed bank)
+4651.1s	54	early stop: no gain above 0.0005 for 750 steps
+4651.1s	55	best val AU-PRO 0.9237 at step 800 (start 0.9172); saved /kaggle/working/results/checkpoints/fold1_mlp.pt
+6169.9s	56	=== fold 2 done
+6169.9s	57	warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s	58	early stop: no gain above 0.0005 for 750 steps
+6169.9s	59	best val AU-PRO 0.9417 at step 400 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_linear.pt
+6169.9s	60	warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s	61	early stop: no gain above 0.0005 for 750 steps
+6169.9s	62	best val AU-PRO 0.9393 at step 0 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_fusion.pt
+6169.9s	63	warm start: lambda=0.2  tau_D=0.1  (fold 2 fixed bank)
+6169.9s	64	early stop: no gain above 0.0005 for 750 steps
+6169.9s	65	best val AU-PRO 0.9435 at step 800 (start 0.9393); saved /kaggle/working/results/checkpoints/fold2_mlp.pt
+7389.6s	66	=== fold 3 done
+7389.6s	67	warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s	68	early stop: no gain above 0.0005 for 750 steps
+7389.6s	69	best val AU-PRO 0.8203 at step 100 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_linear.pt
+7389.6s	70	warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s	71	early stop: no gain above 0.0005 for 750 steps
+7389.6s	72	best val AU-PRO 0.8167 at step 100 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_fusion.pt
+7389.6s	73	warm start: lambda=0.1  tau_D=0.2  (fold 3 fixed bank)
+7389.6s	74	early stop: no gain above 0.0005 for 750 steps
+7389.6s	75	best val AU-PRO 0.8214 at step 200 (start 0.8134); saved /kaggle/working/results/checkpoints/fold3_mlp.pt
+8944.2s	76	=== fold 4 done
+8944.2s	77	warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s	78	early stop: no gain above 0.0005 for 750 steps
+8944.2s	79	best val AU-PRO 0.9805 at step 400 (start 0.9777); saved /kaggle/working/results/checkpoints/fold4_linear.pt
+8944.2s	80	warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s	81	early stop: no gain above 0.0005 for 750 steps
+8944.2s	82	best val AU-PRO 0.9777 at step 0 (start 0.9777); saved /kaggle/working/results/checkpoints/fold4_fusion.pt
+8944.2s	83	warm start: lambda=0.2  tau_D=0.2  (fold 4 fixed bank)
+8944.2s	84	early stop: no gain above 0.0005 for 750 

@@ -1,0 +1,88 @@
+8.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 3 0.00s - to python to disable frozen modules.
+8.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 7 0.00s - to python to disable frozen modules.
+9.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.2s 9 /kaggle/working
+11.6s 10 /kaggle/working/fsiad
+40.0s 11 [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                     [100%][0m
+40.0s 12 [33m=============================== warnings summary ===============================[0m
+40.0s 13 tests/test_training_parts.py::test_overfit_one_episode
+40.0s 14 /kaggle/working/fsiad/tests/test_training_parts.py:130: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+40.0s 15 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+40.0s 16 losses.append(float(loss))
+40.0s 17 
+40.0s 18 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+40.0s 19 [33m[32m36 passed[0m, [33m[1m1 warning[0m[33m in 26.77s[0m[0m
+54.3s 20 cache: /kaggle/input/notebooks/jj9705/fsiad/cache
+54.3s 21 ckpts: /kaggle/input/notebooks/jj9705/fsiad-train/results/checkpoints
+58.9s 22 Part A: learned fusion parameters (/kaggle/input/notebooks/jj9705/fsiad-train/results/checkpoints)
+58.9s 23 fold method  best_step  best_val    lam    tau  tau_d  tau0_init  fixed_lam  fixed_tau_d
+58.9s 24 0 fusion          0    0.9540 0.0000 0.0280 0.0280     0.0280        0.2          0.2
+58.9s 25 0 linear        200    0.9599 0.0050 0.0281 0.0281     0.0280        0.2          0.2
+58.9s 26 0    mlp        700    0.9652 0.0160 0.0288 0.0281     0.0280        0.2          0.2
+58.9s 27 1 fusion       1800    0.9141 0.0833 0.0391 0.0432     0.0373        0.2          0.2
+58.9s 28 1 linear       2000    0.9187 0.0696 0.0387 0.0409     0.0373        0.2          0.2
+58.9s 29 1    mlp       1300    0.9225 0.0360 0.0387 0.0378     0.0373        0.2          0.2
+58.9s 30 2 fusion          0    0.9344 0.0000 0.0247 0.0247     0.0247        0.2          0.1
+58.9s 31 2 linear        200    0.9380 0.0059 0.0245 0.0250     0.0247        0.2          0.1
+58.9s 32 2    mlp        900    0.9413 0.0229 0.0243 0.0259     0.0247        0.2          0.1
+58.9s 33 3 fusion          0    0.7967 0.0000 0.0263 0.0263     0.0263        0.1          0.2
+58.9s 34 3 linear        500    0.8023 0.0085 0.0265 0.0264     0.0263        0.1          0.2
+58.9s 35 3    mlp        500    0.8054 0.0076 0.0265 0.0264     0.0263        0.1          0.2
+58.9s 36 4 fusion          0    0.9756 0.0000 0.0274 0.0274     0.0274        0.2          0.2
+58.9s 37 4 linear        200    0.9797 0.0039 0.0273 0.0275     0.0274        0.2          0.2
+58.9s 38 4    mlp        600    0.9817 0.0094 0.0277 0.0278     0.0274        0.2          0.2
+58.9s 39 
+58.9s 40 median bonus at defect distance 0.1:  learned 0.0002   fixed bank 0.1213   (ratio 0.001)
+58.9s 41 ratio well below 1 -> the learned models barely used the defect bank (the warm-start fix is justified)
+58.9s 42 
+103.1s 43 
+103.1s 44 transistor  (44s)  alignment ratio 1.361   px_aupro x100, mean over 3 seeds:
+103.1s 45 variant             rot  norot  pos_r1  pos_r2  avg_rot_pos2
+103.1s 46 subset
+103.1s 47 all                67.9   69.9    74.1    74.8          74.8
+103.1s 48 type:bent_lead     80.5   79.3    75.4    79.2          81.6
+103.1s 49 type:cut_lead      37.5   38.8    63.1    61.3          55.5
+103.1s 50 type:damaged_case  93.8   93.3    89.6    91.7          93.9
+103.1s 51 type:misplaced     68.3   79.2    80.5    80.4          81.1
+180.7s 52 
+180.7s 53 cable  (77s)  alignment ratio 1.245   px_aupro x100, mean over 3 seeds:
+180.7s 54 variant                     rot  norot  pos_r1  pos_r2  avg_rot_pos2
+180.7s 55 subset
+180.7s 56 all                        88.6   87.8    84.7    87.2          89.5
+180.7s 57 type:bent_wire             99.0   98.9    97.1    98.3          98.9
+180.7s 58 type:cable_swap            44.3   56.1    70.3    70.5          66.6
+180.7s 59 type:combined              95.5   94.3    90.3    93.1          95.7
+180.7s 60 type:cut_inner_insulation  95.8   90.3    80.4    85.2          92.0
+180.7s 61 type:cut_outer_insulation  90.4   85.9    81.0    83.6          87.2
+180.7s 62 type:missing_cable         98.1   97.6    97.6    98.3          99.0
+180.7s 63 type:missing_wire          96.3   92.4    80.6    86.9          92.9
+180.7s 64 type:poke_insulation       99.1   97.6    92.8    95.8          98.2
+181.1s 65 
+181.1s 66 === Summary: px_aupro x100 on all test images, sorted by alignment ratio ===
+181.1s 67 variant       rot  norot  pos_r1  pos_r2  avg_rot_pos2  align  d_norot  d_pos_r1  d_pos_r2  d_avg_rot_pos2
+181.1s 68 category
+181.1s 69 cable       88.57  87.79   84.73   87.24         89.47   1.24    -0.78     -3.84     -1.33            0.90
+181.1s 70 transistor  67.92  69.86   74.05   74.78         74.84   1.36     1.94      6.13      6.86            6.92
+181.1s 71 
+181.1s 72 Mean over categories:
+181.1s 73 variant
+181.1s 74 rot             78.25
+181.1s 75 norot           78.83
+181.1s 76 pos_r1          79.39
+181.1s 77 pos_r2          81.01
+181.1s 78 avg_rot_pos2    82.16
+181.1s 79 
+181.1s 80 rows in /kaggle/working/results/diagnostics.csv
+184.5s 81 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+184.5s 82 cells[i][c] = re.sub('\\\\\|', '|', cell)
+184.7s 83 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+184.7s 84 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+185.5s 85 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+185.5s 86 [NbConvertApp] Writing 8615 bytes to __notebook__.ipynb
+188.0s 87 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+188.4s 88 [NbConvertApp] Writing 281435 bytes to __results__.html
