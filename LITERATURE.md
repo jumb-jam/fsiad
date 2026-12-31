@@ -21,8 +21,8 @@ Numbers match the report's reference list. Links go to the open-access version w
 | 15 | Bergmann et al., The MVTec anomaly detection dataset, IJCV 2021 | https://link.springer.com/article/10.1007/s11263-020-01400-4 |
 | 16 | Bergmann et al., Uninformed students: Student-teacher anomaly detection (defines PRO), CVPR 2020 | https://arxiv.org/abs/1911.02357 |
 | 17 | Kingma and Ba, Adam: A method for stochastic optimization, ICLR 2015 | https://arxiv.org/abs/1412.6980 |
-| 18 | Wilcoxon, Individual comparisons by ranking methods, Biometrics Bulletin 1945 | https://doi.org/10.2307/3001968 (JSTOR) (paywalled) |
-| 19 | Holm, A simple sequentially rejective multiple test procedure, Scand. J. Statist. 1979 | https://www.jstor.org/stable/4615733 (JSTOR) (paywalled) |
+| 18 | Wilcoxon, Individual comparisons by ranking methods, Biometrics Bulletin 1945 | https://doi.org/10.2307/3001968 (JSTOR) |
+| 19 | Holm, A simple sequentially rejective multiple test procedure, Scand. J. Statist. 1979 | https://www.jstor.org/stable/4615733 (JSTOR) |
 | 20 | Bae et al., PNI: Industrial anomaly detection using position and neighborhood information, ICCV 2023 | https://arxiv.org/abs/2211.12634 |
 | 21 | Jang et al., N-pad: Neighboring pixel-based industrial anomaly detection, CVPR Workshops 2023 | https://arxiv.org/abs/2210.08768 |
 | 22 | Liu et al., Component-aware anomaly detection framework (ComAD), 2023 | https://arxiv.org/abs/2305.08509 |
