@@ -33,7 +33,7 @@ Baseline reproduction (1 shot): image AUROC 96.5, pixel AUROC 96.3, AU-PRO 91.7,
 
 | What | Where |
 |---|---|
-| Report (PDF) | submitted on the course page (LaTeX source available on request) |
+| Final report (PDF, 6 pages) | [`report/FS-IAD_report.pdf`](report/FS-IAD_report.pdf) |
 | All results: per-support evaluation table, statistics, per-category tables, diagnostics, run logs | [`results/`](results/) |
 | Literature: all 23 cited papers with links | [`LITERATURE.md`](LITERATURE.md) |
 | Dataset | MVTec AD ([official page](https://www.mvtec.com/company/research/datasets/mvtec-ad)); used via the Kaggle copy [`ipythonx/mvtec-ad`](https://www.kaggle.com/datasets/ipythonx/mvtec-ad) |
